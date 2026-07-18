@@ -25,4 +25,4 @@ If you have any questions or concerns about this Privacy Policy, please contact:
 Developer: Tajani Studio
 Email: soheltajani@gmail.com
 Summary
-This application works completely offline. All business records, invoices, customer (Party) details, and credit (Udhari) records remain strictly on your local device. The Developer and Tajani Studio do not collect, access, transmit, store, sell, or share your data.# BUSINESS-MANAGER-PRIVACY-POLICY
+This application works completely offline. All business records, invoices, customer (Party) details, and credit (Udhari) records remain strictly on your local device. The Developer and Tajani Studio do not collect, access, transmit, store, sell, or share your data.
